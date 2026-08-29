@@ -1,0 +1,6 @@
+{
+  "name": "DevLibrary AI",
+  "description": "AI-powered developer decision engine for library discovery, comparison, stack recommendations, and security analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
